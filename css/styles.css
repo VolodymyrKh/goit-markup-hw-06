@@ -24,6 +24,16 @@
 /* === /VARIABLES === */
 
 /* === COMMON STYLES === */
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
 h1,
 h2,
 h3,
@@ -100,6 +110,10 @@ img {
 }
 
 @media screen and (min-width: 768px) {
+  html {
+    scroll-padding-top: 72px;
+  }
+
   .container {
     max-width: 768px;
   }
@@ -119,6 +133,10 @@ img {
 
 /* === HEADER STYLES === */
 .page-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background-color: var(--white);
   border-bottom: 1px solid var(--cornflower);
   box-shadow:
     0 1px 6px 0 rgba(46 47 66 / 0.08),
