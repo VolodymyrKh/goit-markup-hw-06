@@ -160,6 +160,24 @@ img {
   display: none;
 }
 
+.burger-btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 24px;
+  height: 24px;
+  padding: 0;
+  border: none;
+  background-color: transparent;
+  fill: var(--navy-blue);
+  transition: fill var(--transition-duration-and-func);
+}
+
+.burger-btn:hover,
+.burger-btn:focus {
+  fill: var(--ocean);
+}
+
 .menu-link {
   position: relative;
   display: block;
@@ -228,6 +246,10 @@ img {
   .contact-address {
     display: block;
     font-style: normal;
+  }
+
+  .burger-btn {
+    display: none;
   }
 }
 
