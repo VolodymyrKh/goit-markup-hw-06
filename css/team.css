@@ -1,0 +1,45 @@
+/* === TEAM STYLES === */
+.team-section {
+  background-color: var(--cloud);
+}
+
+.team-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 72px 24px;
+}
+
+.team-list-item {
+  width: 264px;
+  border-radius: 0 0 4px 4px;
+  box-shadow: var(--card-shadow);
+  background-color: var(--white);
+}
+
+.team-list-content {
+  text-align: center;
+  padding: 32px 16px;
+}
+
+.team-list-title {
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 1.2;
+  letter-spacing: 0.02em;
+  color: var(--navy-blue);
+  margin-bottom: 8px;
+}
+
+.team-list-text {
+  line-height: 1.5;
+  letter-spacing: 0.02em;
+  margin-bottom: 8px;
+}
+
+@media screen and (min-width: 768px) {
+  .team-list {
+    row-gap: 64px;
+  }
+}
+/* === /TEAM STYLES === */

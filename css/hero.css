@@ -1,0 +1,103 @@
+/* === HERO STYLES === */
+.hero-section {
+  max-width: 320px;
+  margin: 0 auto;
+  padding: 72px 0;
+  background-color: var(--navy-blue);
+  background-image:
+    linear-gradient(var(--grey), var(--grey)),
+    url('../images/hero/hero-bg-mobile.jpg');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.main-title {
+  max-width: 216px;
+  font-weight: 700;
+  font-size: 36px;
+  line-height: 1.11;
+  letter-spacing: 0.02em;
+  text-align: center;
+  color: var(--white);
+  margin: 0 auto 72px;
+}
+
+.order-btn {
+  display: block;
+  border: none;
+  min-width: 169px;
+  border-radius: 4px;
+  padding: 16px 32px;
+  margin: 0 auto;
+  background-color: var(--iris);
+  box-shadow: 0 4px 4px 0 rgba(0 0 0 / 0.15);
+  font-weight: 500;
+  line-height: 1.5;
+  letter-spacing: 0.04em;
+  color: var(--white);
+  transition: background-color var(--transition-duration-and-func);
+}
+
+.order-btn:hover,
+.order-btn:focus {
+  background-color: var(--ocean);
+}
+
+@media screen and (min-resolution: 192dpi), screen and (min-resolution: 2dppx) {
+  .hero-section {
+    background-image:
+      linear-gradient(var(--grey), var(--grey)),
+      url('../images/hero/hero-bg-mobile@2x.jpg');
+  }
+}
+
+@media screen and (min-width: 768px) {
+  .hero-section {
+    max-width: 768px;
+    padding: 112px 0;
+    background-image:
+      linear-gradient(var(--grey), var(--grey)),
+      url('../images/hero/hero-bg-tablet.jpg');
+  }
+
+  .main-title {
+    max-width: 496px;
+    font-size: 56px;
+    line-height: 1.07;
+    margin-bottom: 36px;
+  }
+}
+
+@media screen and (min-width: 768px) and (min-resolution: 192dpi),
+  screen and (min-width: 768px) and (min-resolution: 2dppx) {
+  .hero-section {
+    background-image:
+      linear-gradient(var(--grey), var(--grey)),
+      url('../images/hero/hero-bg-tablet@2x.jpg');
+  }
+}
+
+@media screen and (min-width: 1158px) {
+  .hero-section {
+    max-width: 1440px;
+    padding: 188px 0;
+    background-image:
+      linear-gradient(var(--grey), var(--grey)),
+      url('../images/hero/hero-bg-desktop.jpg');
+  }
+
+  .main-title {
+    margin-bottom: 48px;
+  }
+}
+
+@media screen and (min-width: 1158px) and (min-resolution: 192dpi),
+  screen and (min-width: 1158px) and (min-resolution: 2dppx) {
+  .hero-section {
+    background-image:
+      linear-gradient(var(--grey), var(--grey)),
+      url('../images/hero/hero-bg-desktop@2x.jpg');
+  }
+}
+/* === /HERO STYLES === */

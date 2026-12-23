@@ -1,0 +1,239 @@
+/* === BACKDROP AND MODAL STYLES === */
+.backdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 999;
+  width: 100%;
+  height: 100%;
+  background-color: var(--navy-blue-modal);
+
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition:
+    opacity var(--transition-duration-and-func),
+    visibility var(--transition-duration-and-func);
+}
+
+.backdrop.is-open {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+
+.modal {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  border-radius: 4px;
+  width: 288px;
+  padding: 72px 16px 24px;
+  background-color: var(--dairy);
+  box-shadow:
+    0 1px 1px 0 rgba(0 0 0 / 0.14),
+    0 1px 3px 0 rgba(0 0 0 / 0.12),
+    0 2px 1px 0 rgba(0 0 0 / 0.2);
+  transition: transform var(--transition-duration-and-func);
+}
+
+.backdrop:not(.is-open) .modal {
+  transform: translate(-50%, -50%) scale(1.5);
+}
+
+.modal-close-btn {
+  position: absolute;
+  top: 24px;
+  right: 24px;
+  padding: 0;
+  line-height: 0;
+  width: 24px;
+  height: 24px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  border: 1px solid rgba(0 0 0 / 0.1);
+  fill: var(--navy-blue);
+  background-color: var(--cornflower);
+
+  transition:
+    background-color var(--transition-duration-and-func),
+    border var(--transition-duration-and-func);
+}
+
+.modal-close-btn:hover,
+.modal-close-btn:focus {
+  border: none;
+  fill: var(--white);
+  background-color: var(--ocean);
+}
+
+.modal-close-btn-icon {
+  transition: fill var(--transition-duration-and-func);
+}
+
+.modal-slogan {
+  max-width: 360px;
+  color: var(--navy-blue);
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 0.02em;
+  text-align: center;
+  text-transform: capitalize;
+  margin-bottom: 16px;
+}
+
+@media screen and (min-width: 768px) {
+  .modal {
+    width: 408px;
+    min-height: 584px;
+    padding: 72px 24px 24px;
+  }
+}
+/* === /BACKDROP AND MODAL STYLES === */
+
+/* === FORM STYLES === */
+.form-field {
+  margin-bottom: 8px;
+}
+
+.form-label {
+  display: block;
+  font-size: 12px;
+  line-height: 1.17;
+  letter-spacing: 0.04em;
+  color: var(--light-slate);
+  margin-bottom: 4px;
+}
+
+.input-wrapper {
+  position: relative;
+}
+
+.form-input {
+  width: 100%;
+  height: 40px;
+  border: 1px solid var(--navy-blue-modal);
+  border-radius: 4px;
+  outline: transparent;
+  background-color: transparent;
+  padding-left: 38px;
+  padding-right: 8px;
+  transition: border-color var(--transition-duration-and-func);
+}
+
+.form-icon {
+  position: absolute;
+  top: 50%;
+  left: 16px;
+  transform: translateY(-50%);
+  fill: var(--navy-blue);
+  transition: fill var(--transition-duration-and-func);
+}
+
+.form-input:focus + .form-icon {
+  fill: var(--iris);
+}
+
+.form-field-message {
+  margin-bottom: 16px;
+}
+
+.form-message {
+  width: 100%;
+  height: 120px;
+  border: 1px solid var(--navy-blue-modal);
+  border-radius: 4px;
+  padding: 8px 16px;
+  background-color: transparent;
+  resize: none;
+  font-size: 12px;
+  line-height: 1.17;
+  letter-spacing: 0.04em;
+  color: var(--navy-blue-modal);
+  outline: transparent;
+  transition: border-color var(--transition-duration-and-func);
+}
+
+.form-message::placeholder {
+  font-size: 12px;
+  line-height: 1.17;
+  letter-spacing: 0.04em;
+  color: var(--navy-blue-modal);
+}
+
+.form-input:focus,
+.form-message:focus {
+  outline: none;
+  border-color: var(--iris);
+}
+
+.form-field-checkbox {
+  margin-bottom: 24px;
+}
+
+.form-checkbox-label {
+  font-size: 12px;
+  line-height: 1.17;
+  letter-spacing: 0.04em;
+  color: var(--light-slate);
+}
+
+.form-checkbox-label > .privacy-policy-link {
+  line-height: 1.33;
+  text-decoration: underline;
+  text-decoration-skip-ink: none;
+  color: var(--iris);
+}
+
+.form-custom-checkbox {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  width: 16px;
+  height: 16px;
+  border-radius: 2px;
+  border: 1px solid var(--navy-blue-modal);
+  fill: transparent;
+  cursor: pointer;
+  margin-right: 8px;
+  transition:
+    fill var(--transition-duration-and-func),
+    background-color var(--transition-duration-and-func),
+    border var(--transition-duration-and-func);
+}
+
+.form-checkbox:checked + .form-checkbox-label .form-custom-checkbox {
+  background-color: var(--ocean);
+  border: none;
+  fill: var(--cloud);
+}
+
+.form-checkbox:focus + .form-checkbox-label .form-custom-checkbox {
+  border-color: var(--ocean);
+}
+
+.form-submit-btn {
+  display: block;
+  border: none;
+  min-width: 169px;
+  margin: 0 auto;
+  font-weight: 500;
+  line-height: 1.5;
+  letter-spacing: 0.04em;
+  color: var(--white);
+  border-radius: 4px;
+  padding: 16px 32px;
+  box-shadow: 0 4px 4px 0 rgba(0 0 0 / 0.15);
+  background-color: var(--iris);
+  transition: background-color var(--transition-duration-and-func);
+}
+
+.form-submit-btn:hover,
+.form-submit-btn:focus {
+  background-color: var(--ocean);
+}
+/* === /FORM STYLES === */
