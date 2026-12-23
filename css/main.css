@@ -1,82 +1,9 @@
-/* === VARIABLES === */
-:root {
-  --primary-font: 'Roboto', sans-serif;
-  --secondary-font: 'Raleway', sans-serif;
-
-  --iris: rgb(77 90 229);
-  --ocean: rgb(64 75 191);
-  --navy-blue: rgb(46 47 66);
-  --green: rgb(49 208 170);
-  --slate: rgb(67 68 85);
-  --light-slate: rgb(142 143 153);
-  --cornflower: rgb(231 233 252);
-  --cloud: rgb(244 244 253);
-  --navy-blue-modal: rgba(46 47 66 / 0.4);
-  --grey: rgba(46 47 66 / 0.7);
-  --white: rgb(255 255 255);
-  --dairy: rgb(252 252 252);
-
-  --card-shadow:
-    0 2px 1px 0 rgba(46 47 66 / 0.08), 0 1px 1px 0 rgba(46 47 66 / 0.16),
-    0 1px 6px 0 rgba(46 47 66 / 0.08);
-  --transition-duration-and-func: 250ms cubic-bezier(0.4, 0, 0.2, 1);
-}
-/* === /VARIABLES === */
-
-/* === BASE STYLES === */
-html {
-  scroll-behavior: smooth;
-}
-
-@media (prefers-reduced-motion: reduce) {
-  html {
-    scroll-behavior: auto;
-  }
-}
-
-h1,
-h2,
-h3,
-h4,
-h5,
-h6,
-p {
-  margin-top: 0;
-  margin-bottom: 0;
-}
-
-a {
-  text-decoration: none;
-  color: inherit;
-}
-
-ul,
-ol {
-  margin-top: 0;
-  margin-bottom: 0;
-  padding-left: 0;
-  list-style-type: none;
-}
-
-button {
-  cursor: pointer;
-}
-
-body {
-  font-family: var(--primary-font);
-  color: var(--slate);
-  background-color: var(--white);
-}
-
-img {
-  display: block;
-  max-width: 100%;
-  height: auto;
-}
-
-@media screen and (min-width: 768px) {
-  html {
-    scroll-padding-top: 72px;
-  }
-}
-/* === /BASE STYLES === */
+@import url('./common.css');
+@import url('./header.css');
+@import url('./hero.css');
+@import url('./features.css');
+@import url('./team.css');
+@import url('./portfolio.css');
+@import url('./footer.css');
+@import url('./modal.css');
+@import url('./mobile-menu.css');

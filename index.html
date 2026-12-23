@@ -17,20 +17,11 @@
     />
     <!-- PAGE STYLES -->
     <link rel="stylesheet" href="./css/main.css" />
-    <link rel="stylesheet" href="./css/common.css" />
-    <link rel="stylesheet" href="./css/header.css" />
-    <link rel="stylesheet" href="./css/hero.css" />
-    <link rel="stylesheet" href="./css/features.css" />
-    <link rel="stylesheet" href="./css/team.css" />
-    <link rel="stylesheet" href="./css/portfolio.css" />
-    <link rel="stylesheet" href="./css/footer.css" />
-    <link rel="stylesheet" href="./css/modal.css" />
-    <link rel="stylesheet" href="./css/mobile-menu.css" />
     <title>Web studio</title>
   </head>
   <body>
     <!-- HEADER -->
-    <header class="page-header">
+    <header class="page-header" id="header">
       <div class="container header-container">
         <nav class="page-navigation">
           <a href="./index.html" class="page-logo logo-header"
@@ -81,7 +72,7 @@
 
     <main>
       <!-- HERO SECTION -->
-      <section class="section hero-section">
+      <section class="section hero-section" id="hero">
         <div class="container">
           <h1 class="main-title">Effective Solutions for Your Business</h1>
           <button class="order-btn" type="button" data-modal-open>
@@ -93,7 +84,7 @@
       <!-- FEATURES SECTION -->
       <section class="section features-section" id="features">
         <div class="container">
-          <h2 class="visually-hidden">Our features</h2>
+          <h2 class="sr-only">Our features</h2>
           <ul class="features-list">
             <li class="features-list-item">
               <div class="icon-wrapper">
@@ -499,7 +490,7 @@
     </main>
 
     <!-- FOOTER -->
-    <footer class="page-footer">
+    <footer class="page-footer" id="footer">
       <div class="container footer-container">
         <div class="footer-left-content">
           <a class="page-logo logo-footer" href="./index.html"
@@ -654,7 +645,7 @@
     </div>
 
     <!-- BACKDROP WITH MODAL -->
-    <div class="backdrop" data-modal>
+    <div class="backdrop" id="modal" data-modal>
       <div class="modal">
         <button
           class="modal-close-btn"
@@ -723,7 +714,7 @@
           </div>
           <div class="form-field-checkbox">
             <input
-              class="form-checkbox visually-hidden"
+              class="form-checkbox sr-only"
               id="user-privacy"
               type="checkbox"
               name="user-privacy"

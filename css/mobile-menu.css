@@ -138,4 +138,9 @@
 .mobile-menu-socials-link:focus {
   background-color: var(--ocean);
 }
+@media screen and (min-width: 768px) {
+  .mobile-menu {
+    display: none;
+  }
+}
 /* === /MOBILE MENU STYLES === */
